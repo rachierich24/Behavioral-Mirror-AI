@@ -1,0 +1,46 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Python (Backend)
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.db
+db.sqlite3
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Next.js (Frontend)
+.next/
+out/
+build/
+dist/
+
+# misc
+.DS_Store
+*.pem
+*.log
+*.local
+
+# env files
+.env*
+
+# vercel/other
+.vercel
+.turbo
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
